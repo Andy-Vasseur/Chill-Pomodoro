@@ -1,73 +1,72 @@
-# React + TypeScript + Vite
+# Chill Pomodoro
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Chill Pomodoro est une application web moderne qui combine la méthode Pomodoro avec une ambiance relaxante pour booster votre productivité tout en douceur.
 
-Currently, two official plugins are available:
+## Fonctionnalités
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Timer Pomodoro** : Choisissez la durée de votre session (15, 20, 25, 30 ou 45 minutes) et suivez le temps restant en temps réel.
+- **Contrôles intuitifs** : Boutons Play/Pause/Stop pour gérer votre session facilement.
+- **Sélection dynamique** : Sélectionnez la durée via des boutons ou un slider interactif.
+- **Ambiance sonore** : Lancez automatiquement une musique YouTube relaxante pendant votre session.
+- **Fond vidéo immersif** : Un fond animé pour une expérience visuelle apaisante.
+- **Aide intégrée** : Un bouton "?" affiche une explication claire de la méthode Pomodoro.
+- **Transitions animées** : Interface fluide grâce à Framer Motion.
 
-## React Compiler
+## Technologies utilisées
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+- **React** : Interface utilisateur dynamique.
+- **TypeScript** : Typage sécurisé et maintenabilité.
+- **Framer Motion** : Animations et transitions modernes.
+- **Tailwind CSS** : Design réactif et élégant.
+- **React Player** : Intégration audio YouTube.
+- **Vite** : Build ultra-rapide et développement moderne.
 
-## Expanding the ESLint configuration
+## Installation
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Clonez le dépôt :
+   ```sh
+   git clone https://github.com/Andy-Vasseur/Chill-Pomodoro.git
+   ```
+2. Installez les dépendances :
+   ```sh
+   npm install
+   ```
+3. Lancez le serveur de développement :
+   ```sh
+   npm run dev
+   ```
+4. Accédez à l'application sur [http://localhost:5173](http://localhost:5173)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Structure du projet
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```
+├── public/
+│   └── icons/
+├── src/
+│   ├── App.tsx
+│   ├── index.css
+│   ├── main.tsx
+│   └── components/
+│       └── Buttons/
+│           └── index.tsx
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Méthode Pomodoro
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+La méthode Pomodoro consiste à travailler par intervalles de 25 minutes (appelés "pomodoros"), suivis de courtes pauses. Après 4 pomodoros, prenez une pause plus longue pour maximiser votre concentration et éviter la fatigue.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Contribuer
+
+Les contributions sont les bienvenues ! N'hésitez pas à ouvrir une issue ou une pull request pour proposer des améliorations ou corriger des bugs.
+
+## Licence
+
+Ce projet est sous licence MIT.
+
+---
+
+**Chill, focus & enjoy your productivity!**
