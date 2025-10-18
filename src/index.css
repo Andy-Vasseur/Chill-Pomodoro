@@ -1,0 +1,12 @@
+/* TailwindCSS */
+@import "tailwindcss";
+
+@theme {
+    --font-space-grotesk: "Space Grotesk", sans-serif;
+}
+
+/* Font Faces */
+@font-face {
+    font-family: "Space Grotesk";
+    src: url("/SpaceGrotesk-VariableFont_wght.ttf");
+}
