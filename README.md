@@ -69,4 +69,4 @@ Ce projet est sous licence MIT.
 
 ---
 
-**Chill, focus & enjoy your productivity!**
+**Chill, focus & enjoy your productivity, Pomodoro!**
